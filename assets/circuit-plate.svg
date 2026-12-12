@@ -1,38 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 330" role="img" aria-labelledby="title description">
-  <title id="title">Deven Gaikwad · Electronics and applied AI</title>
-  <desc id="description">Copper-colored PCB traces lead from a sensor pad through a four-node router mesh to a signal trace.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 352" role="img" aria-labelledby="title desc">
+  <title id="title">Deven Gaikwad | Electronics and applied AI</title>
+  <desc id="desc">DES Pune University - B.Tech ECE (AI &amp; ML). A highlighted path travels across three routers in a two-by-two mesh.</desc>
   <defs>
-    <pattern id="grid" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M24 0H0V24" fill="none" stroke="#22313c" stroke-width="1"/>
+    <linearGradient id="plate" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#122230"/>
+      <stop offset="1" stop-color="#09131e"/>
+    </linearGradient>
+    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#fbc58e"/>
+      <stop offset="1" stop-color="#b36b47"/>
+    </linearGradient>
+    <linearGradient id="link" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#afefe7"/>
+      <stop offset="1" stop-color="#5ac8c6"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse" x="670" y="54">
+      <path d="M20 0H0V20" fill="none" stroke="#2d4554" stroke-width="1"/>
     </pattern>
+    <g id="router">
+      <path d="M-9 -26v5M0 -26v5M9 -26v5M-9 21v5M0 21v5M9 21v5M-26 -9h5M-26 0h5M-26 9h5M21 -9h5M21 0h5M21 9h5"
+            fill="none" stroke="currentColor" stroke-width="2"/>
+      <rect x="-21" y="-21" width="42" height="42" rx="6" fill="#122737" stroke="currentColor" stroke-width="2"/>
+      <rect x="-7" y="-7" width="14" height="14" rx="3" fill="currentColor"/>
+    </g>
   </defs>
-  <rect x="1" y="1" width="1118" height="328" rx="14" fill="#101923" stroke="#637888" stroke-width="2"/>
-  <path d="M678 16H1088V314H605V246Z" fill="url(#grid)"/>
-  <path d="M680 45H1068M680 286H1068" fill="none" stroke="#394a58" stroke-width="1"/>
-  <path d="M705 145H765V112H825M825 217H775V253H720M1018 112H1050V73H1075M1018 217H1041V253H1083"
-        fill="none" stroke="#805958" stroke-width="2.6"/>
-  <path d="M720 183H795V133H835M720 198H813V196H835M980 133H1030V157H1078M980 196H1022V180H1078"
-        fill="none" stroke="#e6a257" stroke-width="3"/>
-  <path d="M856 133H959M856 196H959M856 133V196M959 133V196"
-        stroke="#557d89" stroke-width="3" fill="none"/>
-  <path d="M856 133H959V196" stroke="#8cdfda" stroke-width="5" fill="none"/>
-  <g fill="#142735" stroke="#8cdfda" stroke-width="2">
-    <rect x="840" y="117" width="32" height="32" rx="4"/><rect x="943" y="117" width="32" height="32" rx="4"/>
-    <rect x="840" y="180" width="32" height="32" rx="4"/><rect x="943" y="180" width="32" height="32" rx="4"/>
+
+  <rect x="1" y="1" width="1118" height="350" rx="17" fill="url(#plate)" stroke="#69818f" stroke-width="2"/>
+  <path d="M18 45V18h27M1075 334h27v-27" fill="none" stroke="#83d9d1" stroke-width="1.5"/>
+  <path d="M48 54h39" fill="none" stroke="url(#copper)" stroke-width="3" stroke-linecap="round"/>
+
+  <g font-family="system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
+    <text x="47" y="133" font-size="70" font-weight="750" letter-spacing="-1.9" fill="#f4f9fb">Deven Gaikwad</text>
+    <text x="51" y="178" font-size="29" font-weight="550" fill="#a6e5df">Electronics &amp; applied AI</text>
+    <text x="51" y="226" font-size="23" font-weight="500" fill="#e1edf3">DES Pune University - B.Tech ECE (AI &amp; ML)</text>
+    <path d="M52 254H601" fill="none" stroke="#4d6574" stroke-width="1"/>
+    <text x="52" y="288" font-family="ui-monospace,Consolas,monospace" font-size="17" font-weight="600"
+          letter-spacing="0.7" fill="#f7c18e">FPGA / DSP / EMBEDDED / MACHINE LEARNING</text>
   </g>
-  <g fill="#b5efed">
-    <circle cx="856" cy="133" r="4"/><circle cx="959" cy="133" r="4"/>
-    <circle cx="856" cy="196" r="4"/><circle cx="959" cy="196" r="4"/>
+
+  <rect x="658" y="31" width="428" height="290" rx="11" fill="#0c1824" stroke="#406071"/>
+  <path d="M670 71H1074V279H670Z" fill="url(#grid)" opacity=".63"/>
+  <path d="M670 71h404M670 279h404" fill="none" stroke="#426071"/>
+  <g fill="#b4cbd4" font-family="ui-monospace,Consolas,monospace" font-size="14" letter-spacing="1.1">
+    <text x="679" y="57">2 × 2 MESH NETWORK</text>
+    <text x="679" y="303">XY ROUTING</text>
+    <text x="924" y="303" fill="#9de4dd">R0 → R1 → R3</text>
   </g>
-  <g fill="#16232d" stroke="#e6a257" stroke-width="2">
-    <circle cx="720" cy="183" r="6"/><circle cx="720" cy="198" r="6"/><circle cx="1078" cy="157" r="6"/><circle cx="1078" cy="180" r="6"/>
+
+  <g fill="none" stroke="#735b52" stroke-width="1.7" stroke-linejoin="round">
+    <path d="M688 100h65l16 16h22M688 238h52l21-21h29M989 126h26l22-22h21M985 240h45l23 23"/>
+    <path d="M684 199h27l13-13h50M1005 183h20l10 10h25" opacity=".75"/>
   </g>
-  <g font-family="ui-monospace,Consolas,monospace">
-    <text x="54" y="74" font-size="20" fill="#9cdfda" letter-spacing="2">DES PUNE UNIVERSITY / B.TECH ECE</text>
-    <text x="50" y="145" font-size="60" font-weight="700" fill="#f5f7f8">Deven Gaikwad</text>
-    <text x="54" y="188" font-size="25" fill="#d3dce3">Electronics and applied AI</text>
-    <path d="M54 230H560" stroke="#637888" stroke-width="1.6"/>
-    <text x="54" y="263" font-size="19" fill="#e6a257" letter-spacing="1.1">RTL   /   DSP   /   EMBEDDED   /   ML</text>
-    <text x="713" y="273" font-size="12" fill="#a4b7c3">2 × 2 XY MESH · R0 → R1 → R3</text>
+  <g fill="none" stroke="url(#copper)" stroke-width="2.4" stroke-linejoin="round">
+    <path d="M696 142h39l18-18h46M696 163h44l14 14h18l20 20h7"/>
+    <path d="M975 124h23l19 19h41M975 218h22l19-19h42"/>
+  </g>
+  <g fill="#172632" stroke="#efaf77" stroke-width="2">
+    <circle cx="695" cy="142" r="5"/><circle cx="695" cy="163" r="5"/>
+    <circle cx="1059" cy="143" r="5"/><circle cx="1059" cy="199" r="5"/>
+  </g>
+
+  <path d="M825 124H949V218H825Z" fill="none" stroke="#537681" stroke-width="2.5"/>
+  <path d="M825 124H949V218" fill="none" stroke="#4b9e9c" opacity=".28" stroke-width="12"/>
+  <path d="M825 124H949V218" fill="none" stroke="url(#link)" stroke-width="4" stroke-linejoin="round"/>
+  <path d="m885 118 7 6-7 6M943 167l6 7 6-7" fill="none" stroke="#c9f8ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g color="#a1e6df">
+    <use href="#router" x="825" y="124"/>
+    <use href="#router" x="949" y="124"/>
+    <use href="#router" x="949" y="218"/>
+  </g>
+  <use href="#router" x="825" y="218" color="#71939c"/>
+  <g fill="#a9c4cf" font-family="ui-monospace,Consolas,monospace" font-size="11" text-anchor="middle">
+    <text x="825" y="165">R0</text><text x="949" y="165">R1</text>
+    <text x="825" y="260">R2</text><text x="949" y="260">R3</text>
   </g>
 </svg>

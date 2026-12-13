@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="354" height="236" viewBox="0 0 354 236" role="img" aria-labelledby="title description">
+<title id="title">Public profile activity</title>
+<desc id="description">212 visible contributions, 26 active days, 5 stars across 11 selected projects, and a longest streak of 4 days.</desc>
+<rect x="0.5" y="0.5" width="353" height="235" rx="15" fill="#132638" stroke="#304A60"/>
+<text x="21" y="35" fill="#EDF4FA" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start">Public profile activity</text>
+<text x="21" y="58" fill="#ADBCD0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start">14 Dec 2025 – 13 Dec 2026</text>
+<text x="21" y="108" fill="#A0DBF7" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="700" text-anchor="start">212</text>
+<text x="21" y="131" fill="#ADBCD0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">Visible contributions</text>
+<text x="191" y="108" fill="#A0DBF7" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="700" text-anchor="start">26</text>
+<text x="191" y="131" fill="#ADBCD0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">Active days</text>
+<text x="21" y="181" fill="#A0DBF7" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="700" text-anchor="start">5</text>
+<text x="21" y="204" fill="#ADBCD0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">Stars on selected repos</text>
+<text x="191" y="181" fill="#A0DBF7" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="700" text-anchor="start">4</text>
+<text x="191" y="204" fill="#ADBCD0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">Longest streak, days</text>
+</svg>

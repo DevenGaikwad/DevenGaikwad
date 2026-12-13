@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="354" height="236" viewBox="0 0 354 236" role="img" aria-labelledby="title description">
+<title id="title">Repository language bytes</title>
+<desc id="description">GitHub language bytes across 11 selected public portfolio repositories. The complete language distribution is provided in the public snapshot.</desc>
+<rect x="0.5" y="0.5" width="353" height="235" rx="15" fill="#132638" stroke="#304A60"/>
+<text x="21" y="35" fill="#EDF4FA" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start">Repository languages</text>
+<text x="21" y="58" fill="#ADBCD0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">11 selected public repos · GitHub code bytes</text>
+<rect x="21" y="79" width="12" height="12" rx="2" fill="#73C9F0" stroke="none"/>
+<text x="41" y="91" fill="#EDF4FA" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start">Python</text>
+<text x="172" y="91" fill="#ADBCD0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="end">40.9%</text>
+<path d="M272.000,90.000 A47,47 0 0 1 297.450,176.513" fill="none" stroke="#73C9F0" stroke-width="17"/>
+<rect x="21" y="106" width="12" height="12" rx="2" fill="#93DBB1" stroke="none"/>
+<text x="41" y="118" fill="#EDF4FA" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start">VHDL</text>
+<text x="172" y="118" fill="#ADBCD0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="end">22.3%</text>
+<path d="M297.450,176.513 A47,47 0 0 1 237.349,168.754" fill="none" stroke="#93DBB1" stroke-width="17"/>
+<rect x="21" y="133" width="12" height="12" rx="2" fill="#E9AD77" stroke="none"/>
+<text x="41" y="145" fill="#EDF4FA" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start">TypeScript</text>
+<text x="172" y="145" fill="#ADBCD0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="end">12.0%</text>
+<path d="M237.349,168.754 A47,47 0 0 1 225.003,136.506" fill="none" stroke="#E9AD77" stroke-width="17"/>
+<rect x="21" y="160" width="12" height="12" rx="2" fill="#CAAFE7" stroke="none"/>
+<text x="41" y="172" fill="#EDF4FA" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start">TeX</text>
+<text x="172" y="172" fill="#ADBCD0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="end">9.1%</text>
+<path d="M225.003,136.506 A47,47 0 0 1 232.676,111.258" fill="none" stroke="#CAAFE7" stroke-width="17"/>
+<rect x="21" y="187" width="12" height="12" rx="2" fill="#8398AA" stroke="none"/>
+<text x="41" y="199" fill="#EDF4FA" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start">Other</text>
+<text x="172" y="199" fill="#ADBCD0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="end">15.8%</text>
+<path d="M232.676,111.258 A47,47 0 0 1 272.000,90.000" fill="none" stroke="#8398AA" stroke-width="17"/>
+</svg>

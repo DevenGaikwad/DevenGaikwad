@@ -37,3 +37,22 @@ The Vivado mark comes from [AMD's product artwork](https://commons.wikimedia.org
 The [Devicon MIT license](devicon-LICENSE.txt), [Simple Icons notices](simple-icons-NOTICE.txt) and [MathWorks extension MIT license](mathworks-LICENSE.txt) are included with these assets. GNU Octave's site publishes its [project artwork](https://octave.org/img/octave-logo.svg).
 
 XSim uses the Vivado family mark. STM32CubeIDE uses the STMicroelectronics mark. LTspice uses the symbol cropped from Analog Devices’ public organization artwork.
+
+## Updated tool and identity tiles
+
+| Label | Source and use | Source SHA-256 | Asset Size |
+| --- | --- | --- | --- |
+| Portfolio | DG outline from the [portfolio home](https://deven-gaikwad.vercel.app/) header. The badge reuses the site monogram geometry. | `88fa520f21bde152120a9a2157419eca373fdc85dc5a3e55c09c288bc1fe3dbb` | 101 × 28 |
+| Visual Studio Code | Stable blue icon from the [official icon archive](https://code.visualstudio.com/assets/branding/visual-studio-code-icons.zip). The mark identifies the editor in the tool table. | `74ad401c6487a0dc5af1f6b2935556ab2d3553ae45effc7e1697b4d117d046b6` | 169 × 28 |
+| Matplotlib | [Official documentation icon](https://matplotlib.org/stable/_static/favicon.ico), scaled proportionately. | `a672a58e1f1c7060fb106ef209b1dbe193dbb98a103f0fde910cff9df9ec5e85` | 111 × 28 |
+| SciPy | [Official project artwork](https://scipy.org/images/logo.svg), scaled proportionately. | `77c9f3007b0f564745900dd05a62d9298e491ec48dc1124b75a08268e3383015` | 79 × 28 |
+| Falstad | Typographic tile linking to the [reference](https://falstad.com/circuit/). | — | 69 × 28 |
+| Keil µVision | Typographic tile linking to the [reference](https://www.keil.com/products/uvision/). | — | 100 × 28 |
+| Minitab | Typographic tile linking to the [reference](https://www.minitab.com/en-us/products/minitab/). | — | 71 × 28 |
+| Plotly | Typographic tile linking to the [reference](https://plotly.com/python/). | — | 59 × 28 |
+| C | Typographic tile linking to the [reference](https://en.cppreference.com/w/c). | — | 29 × 28 |
+| C++ | Typographic tile linking to the [reference](https://isocpp.org/). | — | 49 × 28 |
+
+Vivado ML and Vitis retain their existing product badges. AMD’s [Vivado 2026.1 launch guide](https://docs.amd.com/r/2026.1-English/ug893-vivado-ide/Launching-the-Vivado-IDE-on-Windows) shows the matching launcher glyph. Its [site terms](https://www.amd.com/en/legal/copyright.html) limit public reuse of copied artwork. A clean matching Vitis launcher file with a public-use basis was unavailable in the checked [Vitis documentation](https://docs.amd.com/r/2026.1-English/ug1400-vitis-embedded/Getting-Started-with-Vitis).
+
+The [profile banner](../profile-banner.webp) combines original generated circuit texture with deterministic typography. The supplied design references informed the hierarchy. Deven’s name, role and academic program are present as searchable text in the profile. Both versions use WebP. The main frame is 1440 × 415 and the small-screen frame is 788 × 360.

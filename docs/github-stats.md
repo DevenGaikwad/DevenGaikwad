@@ -25,4 +25,19 @@ The denominator is **3,424,185 GitHub language bytes** across the 11 public, ori
 | TeX | 310,147 | 9.1% |
 | Other | 540,176 | 15.8% |
 
-The percentages describe the contents of the included repositories. Programming Languages in the profile records Deven’s separate C, C++ and Python list. [GitHub repository language endpoint](https://docs.github.com/en/rest/repos/repos#list-repository-languages)
+The percentages describe the contents of the included repositories. The profile’s Programming Languages row records Python as a personal skill. [GitHub repository language endpoint](https://docs.github.com/en/rest/repos/repos#list-repository-languages)
+
+## Engineering project coverage
+
+The chart assigns each of the 11 [selected public repositories](../assets/stats/public-snapshot.json) to a primary engineering area. Each repository counts once. The longest bar represents 4 projects.
+
+| Primary area | Projects | Count |
+| --- | --- | ---: |
+| RTL, circuits & DSP | [vhdl-2x2-mesh-noc](https://github.com/DevenGaikwad/vhdl-2x2-mesh-noc), [cmos-8bit-carry-lookahead-vs-ripple](https://github.com/DevenGaikwad/cmos-8bit-carry-lookahead-vs-ripple), [cmos-ota-compensation-stability](https://github.com/DevenGaikwad/cmos-ota-compensation-stability), [comparative-dsp-benchmark](https://github.com/DevenGaikwad/comparative-dsp-benchmark) | 4 |
+| Embedded & robotics | [A18-WiFi-CSI-Space-Monitor](https://github.com/DevenGaikwad/A18-WiFi-CSI-Space-Monitor), [niti-vahan-stage1](https://github.com/DevenGaikwad/niti-vahan-stage1) | 2 |
+| Applied AI | [NewsLens-AI](https://github.com/DevenGaikwad/NewsLens-AI), [ScamSentry](https://github.com/DevenGaikwad/ScamSentry), [pulse-predictors-healing-the-healer](https://github.com/DevenGaikwad/pulse-predictors-healing-the-healer) | 3 |
+| Software & quality | [MatCount](https://github.com/DevenGaikwad/MatCount), [pce-quality-dashboard](https://github.com/DevenGaikwad/pce-quality-dashboard) | 2 |
+
+- [Trace a packet in the mesh NoC](https://deven-gaikwad.vercel.app/work/mesh-noc#routing-demo). Choose source and destination routers to step through deterministic XY routing.
+- [Review the DSP benchmark](https://github.com/DevenGaikwad/comparative-dsp-benchmark#reproduce-in-matlab). Open the MATLAB reproduction steps and compare the archived plots.
+- [Run the PCE dashboard demo](https://github.com/DevenGaikwad/pce-quality-dashboard#run-locally). Start the Streamlit dashboard with the synthetic Excel fixture.

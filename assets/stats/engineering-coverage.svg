@@ -1,26 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="354" height="236" viewBox="0 0 354 236" role="img" aria-labelledby="title desc">
 <title id="title">Engineering project coverage</title>
-<desc id="desc">Engineering project coverage for 11 selected public repositories. RTL, circuits and DSP 4, Embedded and robotics 2, Applied AI 3, Software and quality 2.</desc>
+<desc id="desc">Engineering project coverage for 11 selected public repositories. VLSI, Embedded Systems and Signal Processing 4. Embedded &amp; Robotics 2. Applied AI 3. Software &amp; Quality 2.</desc>
 <rect x=".5" y=".5" width="353" height="235" rx="15" fill="#132638" stroke="#304A60"/>
 <g font-family="Arial, Helvetica, sans-serif">
 <text x="21" y="35" font-size="21" font-weight="700" fill="#EDF4FA">Engineering project coverage</text>
 <text x="21" y="58" font-size="14" fill="#ADBCD0">11 selected public repos · by primary area</text>
-<text x="21" y="91" fill="#EDF4FA" font-size="15">RTL, circuits &amp; DSP</text>
-<rect x="199" y="82" width="105" height="7" rx="3.5" fill="#2B4356"/>
-<rect x="199" y="82" width="105" height="7" rx="3.5" fill="#73C9F0"/>
-<text x="333" y="91" fill="#EDF4FA" font-size="16" font-weight="700" text-anchor="end">4</text>
-<text x="21" y="126" fill="#EDF4FA" font-size="15">Embedded &amp; robotics</text>
-<rect x="199" y="117" width="105" height="7" rx="3.5" fill="#2B4356"/>
-<rect x="199" y="117" width="52.5" height="7" rx="3.5" fill="#73C9F0"/>
-<text x="333" y="126" fill="#EDF4FA" font-size="16" font-weight="700" text-anchor="end">2</text>
-<text x="21" y="161" fill="#EDF4FA" font-size="15">Applied AI</text>
-<rect x="199" y="152" width="105" height="7" rx="3.5" fill="#2B4356"/>
-<rect x="199" y="152" width="78.75" height="7" rx="3.5" fill="#73C9F0"/>
-<text x="333" y="161" fill="#EDF4FA" font-size="16" font-weight="700" text-anchor="end">3</text>
-<text x="21" y="196" fill="#EDF4FA" font-size="15">Software &amp; quality</text>
-<rect x="199" y="187" width="105" height="7" rx="3.5" fill="#2B4356"/>
-<rect x="199" y="187" width="52.5" height="7" rx="3.5" fill="#73C9F0"/>
-<text x="333" y="196" fill="#EDF4FA" font-size="16" font-weight="700" text-anchor="end">2</text>
-<path d="M21 212H333" stroke="#304A60"/>
+<text x="21" y="84" fill="#EDF4FA" font-size="15">
+  <tspan x="21">VLSI, Embedded Systems</tspan>
+  <tspan x="21" dy="18">and Signal Processing</tspan>
+</text>
+<rect x="205" y="83" width="99" height="7" rx="3.5" fill="#73C9F0"/>
+<text x="333" y="92" fill="#EDF4FA" font-size="16" font-weight="700" text-anchor="end">4</text>
+<text x="21" y="135" fill="#EDF4FA" font-size="15">Embedded &amp; Robotics</text>
+<rect x="205" y="126" width="99" height="7" rx="3.5" fill="#2B4356"/>
+<rect x="205" y="126" width="49.5" height="7" rx="3.5" fill="#73C9F0"/>
+<text x="333" y="135" fill="#EDF4FA" font-size="16" font-weight="700" text-anchor="end">2</text>
+<text x="21" y="168" fill="#EDF4FA" font-size="15">Applied AI</text>
+<rect x="205" y="159" width="99" height="7" rx="3.5" fill="#2B4356"/>
+<rect x="205" y="159" width="74.25" height="7" rx="3.5" fill="#73C9F0"/>
+<text x="333" y="168" fill="#EDF4FA" font-size="16" font-weight="700" text-anchor="end">3</text>
+<text x="21" y="201" fill="#EDF4FA" font-size="15">Software &amp; Quality</text>
+<rect x="205" y="192" width="99" height="7" rx="3.5" fill="#2B4356"/>
+<rect x="205" y="192" width="49.5" height="7" rx="3.5" fill="#73C9F0"/>
+<text x="333" y="201" fill="#EDF4FA" font-size="16" font-weight="700" text-anchor="end">2</text>
+<path d="M21 217H333" stroke="#304A60"/>
 </g>
 </svg>

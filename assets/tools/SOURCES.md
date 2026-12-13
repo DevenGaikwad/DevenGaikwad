@@ -71,7 +71,7 @@ The [profile banner](../profile-banner.webp) combines original generated circuit
 | Tool | Reason |
 | --- | --- |
 | Keil µVision | Arm’s logo-use requirements call for authorization. The submitted screenshots identify the icon. [Source](https://www.arm.com/company/policies/trademarks/guidelines-trademarks) |
-| Minitab | The media and consultant asset package requires written permission for other uses. [Source](https://customer.minitab.com/en-us/legal/press-images/) |
+| Minitab | The [UNLV catalog image](https://www.it.unlv.edu/sites/default/files/styles/250_width/public/sites/default/files/assets/software/logos/minitab.png?itok=x3K0A4HF) identifies Minitab Statistical Software. The press package specifies written permission for use outside its listed audiences. [Minitab artwork terms](https://customer.minitab.com/en-us/legal/press-images/) |
 | LTspice | The former triangle was a corporate Analog Devices mark. No suitable application artwork with an applicable reuse basis was verified. [Source](https://www.analog.com/en/resources/design-tools-and-calculators/ltspice-simulator.html) |
 | MySQL Workbench | Oracle publishes an application icon in the source tree. The published logo permission covers designated conditional-use marks. [Source](https://www.mysql.com/about/legal/trademark.html) |
 | ngspice | The published wide project title artwork is unsuitable at the compact size. [Source](https://ngspice.sourceforge.io/) |

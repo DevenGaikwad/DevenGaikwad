@@ -54,7 +54,7 @@ I work across embedded sensing, FPGA and CMOS design, digital signal processing 
 
 ## GitHub Stats
 
-<a href="docs/github-stats.md#engineering-project-coverage"><img src="assets/stats/engineering-coverage.svg" width="354" alt="Engineering project coverage for 11 selected public repositories. RTL, circuits and DSP 4, Embedded and robotics 2, Applied AI 3, Software and quality 2."></a>
+<a href="docs/github-stats.md#engineering-project-coverage"><img src="assets/stats/engineering-coverage.svg" width="354" alt="Engineering project coverage for 11 selected public repositories. VLSI, Embedded Systems and Signal Processing 4. Embedded &amp; Robotics 2. Applied AI 3. Software &amp; Quality 2."></a>
 <a href="docs/github-stats.md#repository-languages"><img src="assets/stats/repository-languages.svg" width="354" alt="Languages across 11 selected repositories by GitHub code bytes. Python 40.9%, VHDL 22.3%, TypeScript 12.0%, TeX 9.1%, remaining languages 15.8%."></a>
 
 ### Engineering evidence

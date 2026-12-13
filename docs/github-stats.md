@@ -33,10 +33,10 @@ The chart assigns each of the 11 [selected public repositories](../assets/stats/
 
 | Primary area | Projects | Count |
 | --- | --- | ---: |
-| RTL, circuits & DSP | [vhdl-2x2-mesh-noc](https://github.com/DevenGaikwad/vhdl-2x2-mesh-noc), [cmos-8bit-carry-lookahead-vs-ripple](https://github.com/DevenGaikwad/cmos-8bit-carry-lookahead-vs-ripple), [cmos-ota-compensation-stability](https://github.com/DevenGaikwad/cmos-ota-compensation-stability), [comparative-dsp-benchmark](https://github.com/DevenGaikwad/comparative-dsp-benchmark) | 4 |
-| Embedded & robotics | [A18-WiFi-CSI-Space-Monitor](https://github.com/DevenGaikwad/A18-WiFi-CSI-Space-Monitor), [niti-vahan-stage1](https://github.com/DevenGaikwad/niti-vahan-stage1) | 2 |
+| VLSI, Embedded Systems and Signal Processing | [vhdl-2x2-mesh-noc](https://github.com/DevenGaikwad/vhdl-2x2-mesh-noc), [cmos-8bit-carry-lookahead-vs-ripple](https://github.com/DevenGaikwad/cmos-8bit-carry-lookahead-vs-ripple), [cmos-ota-compensation-stability](https://github.com/DevenGaikwad/cmos-ota-compensation-stability), [comparative-dsp-benchmark](https://github.com/DevenGaikwad/comparative-dsp-benchmark) | 4 |
+| Embedded & Robotics | [A18-WiFi-CSI-Space-Monitor](https://github.com/DevenGaikwad/A18-WiFi-CSI-Space-Monitor), [niti-vahan-stage1](https://github.com/DevenGaikwad/niti-vahan-stage1) | 2 |
 | Applied AI | [NewsLens-AI](https://github.com/DevenGaikwad/NewsLens-AI), [ScamSentry](https://github.com/DevenGaikwad/ScamSentry), [pulse-predictors-healing-the-healer](https://github.com/DevenGaikwad/pulse-predictors-healing-the-healer) | 3 |
-| Software & quality | [MatCount](https://github.com/DevenGaikwad/MatCount), [pce-quality-dashboard](https://github.com/DevenGaikwad/pce-quality-dashboard) | 2 |
+| Software & Quality | [MatCount](https://github.com/DevenGaikwad/MatCount), [pce-quality-dashboard](https://github.com/DevenGaikwad/pce-quality-dashboard) | 2 |
 
 - [Trace a packet in the mesh NoC](https://deven-gaikwad.vercel.app/work/mesh-noc#routing-demo). Choose source and destination routers to step through deterministic XY routing.
 - [Review the DSP benchmark](https://github.com/DevenGaikwad/comparative-dsp-benchmark#reproduce-in-matlab). Open the MATLAB reproduction steps and compare the archived plots.
